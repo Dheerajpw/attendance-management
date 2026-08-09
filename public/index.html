@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Attendance Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Attendance Management System</h1>
+
+        <!-- Date Search Section -->
+        <div class="search-section">
+
+            <label for="attendanceDate">
+                Select Date:
+            </label>
+
+            <input
+                type="date"
+                id="attendanceDate"
+            >
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+
+        <!-- Students Section -->
+        <div id="studentsSection">
+
+            <h2>Students Attendance</h2>
+
+            <div id="studentsList"></div>
+
+            <button
+                id="markAttendanceBtn"
+                class="mark-btn"
+            >
+                Mark Attendance
+            </button>
+
+        </div>
+
+
+        <!-- Attendance Result Section -->
+        <div id="attendanceResult">
+
+            <h2>Today's Attendance</h2>
+
+            <div id="markedList"></div>
+
+        </div>
+
+
+        <!-- Report Section -->
+        <div class="report-section">
+
+            <button id="reportBtn">
+                Fetch Attendance Report
+            </button>
+
+            <div id="reportList"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
